@@ -22,3 +22,4 @@ a{color:var(--acc)}
 footer{margin-top:4rem;padding-top:1.2rem;border-top:1px solid var(--line);font-size:.85rem;color:var(--mute)}
 footer a{color:var(--mute)}
 :focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.photo{border-radius:50%;object-fit:cover;display:block;margin:0 0 1.5rem}
