@@ -1,0 +1,18 @@
+{
+  "types": [
+    {
+      "id": "contact",
+      "nom": "Prise de contact",
+      "duree": "30 minutes",
+      "description": "Prenons 30 minutes pour simplement nous rencontrer et parler d’un sujet pour lequel vous vous demandez si le coaching serait approprié.",
+      "url": "https://cal.meetergo.com/ao-coach/contact?pv=f3e16224748770d6&pvv=card"
+    },
+    {
+      "id": "session",
+      "nom": "Séance de coaching",
+      "duree": "45 minutes, 1 heure ou 1 h 30",
+      "description": "Pour les personnes déjà en contact avec moi : nous avons validé ensemble de faire une séance et sa durée. Choisissez votre créneau.",
+      "url": "https://cal.meetergo.com/ao-coach/session?pv=f3e16224748770d6&pvv=card"
+    }
+  ]
+}
