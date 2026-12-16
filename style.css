@@ -58,3 +58,5 @@ body:has(#p1:target) .tabs a[href="#p1"],body:has(#p2:target) .tabs a[href="#p2"
 [hidden]{display:none!important}
 @media(min-width:700px){#embed iframe{height:760px}}
 footer{border-top:1px solid var(--line);padding:1.2rem 1.5rem 2rem;text-align:center;font-size:.8rem;color:#6a6f72}footer a{color:inherit}
+nav a{white-space:nowrap}
+@media(max-width:520px){nav{gap:1rem;padding:1rem}nav .nom{font-size:.92rem}}
