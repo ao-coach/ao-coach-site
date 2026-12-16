@@ -21,7 +21,7 @@ h1{margin:0;line-height:1.15}
 .home nav{position:absolute;top:0;left:0;right:0}
 .cta{display:inline-block;margin-top:1.8rem;background:#FAF8F5;color:var(--deep);padding:1.15rem 3.2rem;border-radius:.5rem;font-weight:700;font-size:1.22rem;text-decoration:none;box-shadow:0 8px 22px rgba(0,0,0,.4);animation:glow 2.6s ease-in-out infinite}
 .cta:hover{background:#fff}
-@keyframes glow{0%,100%{box-shadow:0 8px 22px rgba(0,0,0,.4),0 0 10px 0 rgba(250,248,245,.06)}50%{box-shadow:0 8px 22px rgba(0,0,0,.4),0 0 18px 2px rgba(250,248,245,.16)}}
+@keyframes glow{0%,100%{box-shadow:0 8px 22px rgba(0,0,0,.4),0 0 14px 1px rgba(250,248,245,.12)}50%{box-shadow:0 8px 22px rgba(0,0,0,.4),0 0 30px 6px rgba(250,248,245,.38)}}
 @media(prefers-reduced-motion:reduce){.cta{animation:none;box-shadow:0 8px 22px rgba(0,0,0,.4),0 0 14px 1px rgba(250,248,245,.12)}}
 @supports (background-clip:text) or (-webkit-background-clip:text){.knock{background:var(--grad);background-attachment:fixed;-webkit-background-clip:text;background-clip:text;color:transparent}}
 .more{position:absolute;bottom:.9rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.15rem;color:var(--gold);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
@@ -73,3 +73,4 @@ nav a{white-space:nowrap}
 .p4{min-height:0}
 .tally{width:100%;height:560px;border:0;display:block}
 .p4 .repli{display:block;text-align:center;font-size:.85rem;margin-top:.4rem}
+.p4{text-align:center}.p4 .lk{margin:.4rem 0 0}.sep{border:0;border-top:1px solid var(--line);margin:1.6rem auto;width:60%}.p4 .lead{margin:0 0 .4rem}
