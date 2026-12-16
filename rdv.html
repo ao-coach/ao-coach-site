@@ -10,22 +10,25 @@
 <link rel="icon" href="data:,">
 </head>
 <body>
-<header class="band mini"><nav aria-label="Navigation"><a class="nom" href="index.html">Allan Oudomphong</a><a href="outils.html">Outils gratuits</a><a href="rdv.html" aria-current="page">Réserver</a></nav><h1>Réserver</h1></header>
+<header class="band mini"><nav aria-label="Navigation"><a class="nom" href="index.html">Allan Oudomphong</a><a href="index.html#p4">Contact</a><a href="outils.html">Outils gratuits</a><a href="rdv.html" aria-current="page">Réserver</a></nav><h1>Réserver</h1></header>
 <main class="page">
-<p>Choisissez le type de rendez-vous. Le calendrier s’affiche juste en dessous.</p>
+<div id="choix">
+<p>Choisissez le type de rendez-vous.</p>
 <!-- rdv:start (généré par build-rdv.ps1 à partir de rdv.json : ne pas modifier à la main) -->
 <ul class="types">
 <li><a class="type" href="https://cal.meetergo.com/ao-coach/contact?pv=f3e16224748770d6&amp;pvv=card" aria-expanded="false"><strong>Prise de contact</strong><span class="d">30 minutes</span><p>Prenons 30 minutes pour simplement nous rencontrer et parler d’un sujet pour lequel vous vous demandez si le coaching serait appropri&#233;.</p></a></li>
 <li><a class="type" href="https://cal.meetergo.com/ao-coach/session?pv=f3e16224748770d6&amp;pvv=card" aria-expanded="false"><strong>S&#233;ance de coaching</strong><span class="d">45 minutes, 1 heure ou 1 h 30</span><p>Pour les personnes d&#233;j&#224; en contact avec moi : nous avons valid&#233; ensemble de faire une s&#233;ance et sa dur&#233;e. Choisissez votre cr&#233;neau.</p></a></li>
 </ul>
 <!-- rdv:end -->
+</div>
 <div id="embed" hidden>
-<p class="info">Cette page de réservation est fournie par meetergo : elle n’est chargée qu’après votre choix.</p>
+<button class="retour" type="button" id="retour"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>Choisir un autre type</button>
+<h2 id="embed-titre"></h2>
 <iframe id="embed-frame" title="Calendrier de réservation"></iframe>
 <a class="repli" id="embed-repli" href="#" target="_blank" rel="noopener">Ouvrir ce calendrier dans une nouvelle page</a>
 </div>
 </main>
-<footer>© 2026 Allan Oudomphong · <a href="mentions.html">Mentions légales</a> · Aucun cookie, aucun traceur</footer>
+<footer>© 2026 Allan Oudomphong · <a href="mentions.html">Mentions légales</a> · Aucun cookie déposé par ce site</footer>
 <script src="rdv.js"></script>
 </body>
 </html>
