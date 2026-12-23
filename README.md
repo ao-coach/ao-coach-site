@@ -7,7 +7,7 @@ Les passages surlignés (`class="todo"`) sont à remplacer avant publication. D�
 Modifier `rdv.json` (nom, durée, description, URL meetergo), puis `..\build-rdv.ps1` (lancé aussi par `deploy.ps1`). Ne pas modifier à la main le bloc entre `rdv:start` et `rdv:end` de `rdv.html`.
 
 ## Citations (/citations/)
-Modifier `..\citations.txt`, puis `..\build-citations.ps1`. Page publique, sans lien depuis le site, `noindex`.
+Modifier `..\citations.txt`, puis `..\build-citations.ps1`. Page publique, liée depuis le bas de l'accueil, `noindex`. En une commande : `..\publier-citations.ps1` (génère, commite et publie).
 
 ## Versions des fichiers
 Après une modification d'un `.css` ou `.js`, changer le `?v=` des pages qui l'appellent.
