@@ -27,7 +27,7 @@
     courante = choix[Math.floor(Math.random() * choix.length)];
     afficher(courante);
   }
-  /* Fondu : l'ancienne citation s'efface, la nouvelle apparaît, puis l'auteur 2 s plus tard. */
+  /* Fondu : l'ancienne citation s'efface, la nouvelle apparaît, puis l'auteur 1,5 s plus tard. */
   function afficher(q) {
     var premiere = !texte.textContent;
     attentes.forEach(clearTimeout);
@@ -37,7 +37,7 @@
       texte.textContent = '« ' + q.t + ' »';
       ref.textContent = (q.a ? '— ' : '') + reference(q);
       texte.classList.add('vu');
-      attentes.push(setTimeout(function () { ref.classList.add('vu'); }, FONDU + 2000));
+      attentes.push(setTimeout(function () { ref.classList.add('vu'); }, FONDU + 1500));
     }, premiere ? 50 : FONDU)];
   }
   function copieDeSecours(valeur) {
@@ -51,7 +51,7 @@
   }
   copier.addEventListener('click', function () {
     var r = reference(courante);
-    var valeur = courante.t + (r ? ' — ' + r : '');
+    var valeur = '« ' + courante.t + ' »' + (r ? ' — ' + r : '');
     var copie = navigator.clipboard && window.isSecureContext ? navigator.clipboard.writeText(valeur) : copieDeSecours(valeur);
     copie.then(function () {
       copier.classList.add('ok');
