@@ -2,7 +2,7 @@
 html{color-scheme:dark;background:#001519}
 body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:#fff;
 background:radial-gradient(38rem 20rem at 8% 100%,#00808a40,transparent),linear-gradient(115deg,#001519 0%,#00262b 30%,#35112a 66%,#6f0d2e 100%) fixed}
-main{flex:1;display:flex;flex-direction:column;justify-content:center;padding:3.5rem 1.5rem;max-width:40rem;width:100%;margin:0 auto;text-align:center}
+main{flex:1;display:flex;flex-direction:column;justify-content:center;padding:3.4rem 1.5rem 1rem;max-width:40rem;width:100%;margin:0 auto;text-align:center}
 .nom{position:absolute;top:1rem;left:1.5rem;font:600 .85rem Georgia,"Times New Roman",serif;color:#b0b4b8;text-decoration:none}
 .nom:hover{text-decoration:underline;text-underline-offset:.3em}
 @media(max-width:520px){.nom{left:1rem;font-size:.82rem}}
@@ -13,7 +13,7 @@ figcaption{margin-top:1.4rem;color:#D9B66A;font-size:.95rem}
 #texte.vu,#ref.vu{opacity:1}
 figcaption{min-height:1.6em}
 #liste{list-style:none;padding:0;margin:0}#liste li{margin:0 0 1.5rem}
-nav{display:flex;justify-content:center;align-items:center;gap:1rem;padding:1rem 1rem calc(2rem + env(safe-area-inset-bottom))}
+nav{display:flex;justify-content:center;align-items:center;gap:1rem;padding:0 1rem calc(2rem + env(safe-area-inset-bottom))}
 button,select{height:3.25rem;border:1px solid #ffffff55;background:#ffffff14;color:#fff;font:inherit;cursor:pointer}
 button{width:3.25rem;border-radius:50%;display:grid;place-items:center;flex:none}
 select{border-radius:2rem;padding:0 1rem;min-width:0;max-width:14rem}
