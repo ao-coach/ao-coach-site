@@ -2,13 +2,13 @@
 html{color-scheme:dark;background:#001519}
 body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:#fff;
 background:radial-gradient(38rem 20rem at 8% 100%,#00808a40,transparent),linear-gradient(115deg,#001519 0%,#00262b 30%,#35112a 66%,#6f0d2e 100%) fixed}
-main{flex:1;display:flex;flex-direction:column;justify-content:center;padding:3.4rem 1.5rem 1rem;max-width:40rem;width:100%;margin:0 auto;text-align:center}
+main{flex:1;display:flex;flex-direction:column;justify-content:center;padding:5.73rem 1.5rem 3.75rem;max-width:40rem;width:100%;margin:0 auto;text-align:center}
 .nom{position:absolute;top:1rem;left:1.5rem;font:600 .85rem Georgia,"Times New Roman",serif;color:#b0b4b8;text-decoration:none}
 .nom:hover{text-decoration:underline;text-underline-offset:.3em}
 @media(max-width:520px){.nom{left:1rem;font-size:.82rem}}
-figure{margin:0}
+figure{margin:0;position:relative}
 blockquote{margin:0;font:clamp(1.5rem,5vw,2.2rem)/1.4 Georgia,"Times New Roman",serif}
-figcaption{margin-top:1.4rem;color:#D9B66A;font-size:.95rem}
+figcaption{position:absolute;top:100%;left:0;right:0;margin-top:1.4rem;color:#D9B66A;font-size:.95rem}
 #texte,#ref{opacity:0;transition:opacity .8s ease}
 #texte.vu,#ref.vu{opacity:1}
 figcaption{min-height:1.6em}
