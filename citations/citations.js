@@ -2,8 +2,10 @@
 (function () {
   var liste = document.getElementById('liste');
   if (!liste) return;
+  /* « / » entourée d'espaces = retour à la ligne ; « // » = ligne vide entre deux strophes. */
+  function vers(t) { return t.replace(/\s+\/\/\s+/g, '\n\n').replace(/\s+\/\s+/g, '\n'); }
   var toutes = Array.prototype.map.call(liste.children, function (li) {
-    return { t: li.textContent, a: li.getAttribute('data-a'), s: li.getAttribute('data-s'), c: li.getAttribute('data-c') };
+    return { t: vers(li.textContent), a: li.getAttribute('data-a'), s: li.getAttribute('data-s'), c: li.getAttribute('data-c') };
   });
   var select = document.getElementById('categorie');
   var copier = document.getElementById('copier');
