@@ -75,3 +75,13 @@ nav a{white-space:nowrap}
 .p4 .repli{display:block;text-align:center;font-size:.85rem;margin-top:.4rem}
 .p4{text-align:center}.p4 .lk{margin:.4rem 0 0}.sep{border:0;border-top:1px solid var(--line);margin:1.6rem auto;width:60%}.p4 .lead{margin:0 0 .4rem}
 .rv{color:#8e1a5c;font-weight:600}
+/* accueil sur téléphone */
+@media(max-width:520px){
+.home nav{display:none}
+.home .band{padding:3.5rem 1rem 3.4rem}
+.band .sub{font-size:min(.66rem,2.5vw);letter-spacing:.05em;white-space:nowrap}
+.cta{padding:.8rem 1.7rem;font-size:1rem}
+.c{padding-left:1rem;padding-right:1rem}
+.tabs{flex-wrap:nowrap;justify-content:space-between;gap:.5rem}
+.tabs a{font-size:.92rem;white-space:nowrap}
+}

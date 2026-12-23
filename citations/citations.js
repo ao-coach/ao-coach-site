@@ -9,7 +9,9 @@
   var copier = document.getElementById('copier');
   var texte = document.getElementById('texte');
   var ref = document.getElementById('ref');
+  var FONDU = 800; /* même durée que la transition dans citations.css */
   var courante;
+  var attentes = [];
 
   toutes.map(function (q) { return q.c; })
     .filter(function (c, i, tous) { return c && tous.indexOf(c) === i; })
@@ -23,8 +25,20 @@
     var choix = toutes.filter(function (q) { return !select.value || q.c === select.value; });
     if (choix.length > 1) choix = choix.filter(function (q) { return q !== courante; });
     courante = choix[Math.floor(Math.random() * choix.length)];
-    texte.textContent = '« ' + courante.t + ' »';
-    ref.textContent = reference(courante);
+    afficher(courante);
+  }
+  /* Fondu : l'ancienne citation s'efface, la nouvelle apparaît, puis l'auteur 2 s plus tard. */
+  function afficher(q) {
+    var premiere = !texte.textContent;
+    attentes.forEach(clearTimeout);
+    texte.classList.remove('vu');
+    ref.classList.remove('vu');
+    attentes = [setTimeout(function () {
+      texte.textContent = '« ' + q.t + ' »';
+      ref.textContent = (q.a ? '— ' : '') + reference(q);
+      texte.classList.add('vu');
+      attentes.push(setTimeout(function () { ref.classList.add('vu'); }, FONDU + 2000));
+    }, premiere ? 50 : FONDU)];
   }
   function copieDeSecours(valeur) {
     var zone = document.createElement('textarea');
