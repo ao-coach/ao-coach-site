@@ -6,6 +6,9 @@ Les passages surlignés (`class="todo"`) sont à remplacer avant publication. D�
 ## Types de rendez-vous
 Modifier `rdv.json` (nom, durée, description, URL meetergo), puis `..\build-rdv.ps1` (lancé aussi par `deploy.ps1`). Ne pas modifier à la main le bloc entre `rdv:start` et `rdv:end` de `rdv.html`.
 
+## Citations (/citations/)
+Modifier `..\citations.txt`, puis `..\build-citations.ps1`. Page publique, sans lien depuis le site, `noindex`.
+
 ## Mise en ligne (une seule fois, avec accord d'Allan)
 1. Créer un dépôt GitHub vide, puis `git remote add origin <url>`.
 2. Après le premier `.\deploy.ps1` : Settings > Pages > Source = branche `gh-pages`, domaine `ao-coach.fr`, cocher HTTPS.
