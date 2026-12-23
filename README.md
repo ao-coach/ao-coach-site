@@ -9,6 +9,9 @@ Modifier `rdv.json` (nom, durée, description, URL meetergo), puis `..\build-rdv
 ## Citations (/citations/)
 Modifier `..\citations.txt`, puis `..\build-citations.ps1`. Page publique, sans lien depuis le site, `noindex`.
 
+## Versions des fichiers
+Après une modification d'un `.css` ou `.js`, changer le `?v=` des pages qui l'appellent.
+
 ## Mise en ligne (une seule fois, avec accord d'Allan)
 1. Créer un dépôt GitHub vide, puis `git remote add origin <url>`.
 2. Après le premier `.\deploy.ps1` : Settings > Pages > Source = branche `gh-pages`, domaine `ao-coach.fr`, cocher HTTPS.

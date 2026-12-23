@@ -10,7 +10,7 @@ a{color:inherit}
 .band{background:var(--grad);color:#fff;text-align:center;position:relative}
 nav{display:flex;justify-content:flex-end;align-items:baseline;gap:1.6rem;padding:1rem 1.5rem;font-size:.9rem}
 nav a{color:#ffffffbb;text-decoration:none}nav a:hover,nav a[aria-current]{color:#fff;text-decoration:underline;text-underline-offset:.3em}
-nav .nom{margin-right:auto;font:600 .85rem Georgia,serif;color:#969a9e}
+nav .nom{margin-right:auto;font:600 .85rem Georgia,serif;color:#b0b4b8}
 .ph{width:9rem;height:9rem;border-radius:50%;object-fit:cover;border:3px solid var(--gold);padding:.3rem;background:#00232780}
 h1{margin:0;line-height:1.15}
 .band h1{color:#fff;font-size:clamp(2rem,5vw,2.4rem);margin:.8rem 0 .25rem}
