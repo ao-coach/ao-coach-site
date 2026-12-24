@@ -87,9 +87,9 @@ nav a{white-space:nowrap}
 
 /* mode sombre : le bandeau est déjà sombre ; on assombrit la page claire (sinon le navigateur l'inverse seul et le bouton devient invisible) */
 @media(prefers-color-scheme:dark){
-:root{--bg:#0e1517;--line:#2b3639;--txt:#e6eaeb;--soft:#b9c3c6;--jet:#e8f1f3;--am:#e27aa2}
+:root{--bg:#0e1517;--line:#2b3639;--txt:#e6eaeb;--soft:#b9c3c6;--jet:#e8f1f3;--am:#dc4f74}
 .tabs a,.legal,footer{color:#9aa5a8}
-.rv{color:#ec8fbb}
+.rv{color:#dc4f74}
 .tally{background:#fff;border-radius:.6rem}
 .todo{background:#5a4d12;color:#fff3b0}
 }
