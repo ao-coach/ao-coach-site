@@ -1,5 +1,5 @@
 *{box-sizing:border-box}
-:root{color-scheme:light;--jet:#002327;--am:#8c1236;--deep:#6f0d2e;--gold:#D9B66A;--blue:#64A6BD;--bg:#FBF9FF;--line:#d9d6e0;--txt:#1c2224;--soft:#3d484b;--grad:radial-gradient(38rem 20rem at 8% 100%,#00808a40,transparent),linear-gradient(115deg,#001519 0%,#00262b 30%,#35112a 66%,#6f0d2e 100%)}
+:root{color-scheme:light dark;--jet:#002327;--am:#8c1236;--deep:#6f0d2e;--gold:#D9B66A;--blue:#64A6BD;--bg:#FBF9FF;--line:#d9d6e0;--txt:#1c2224;--soft:#3d484b;--grad:radial-gradient(38rem 20rem at 8% 100%,#00808a40,transparent),linear-gradient(115deg,#001519 0%,#00262b 30%,#35112a 66%,#6f0d2e 100%)}
 html{scroll-behavior:smooth}
 body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--txt);background:var(--bg)}
 h1,h2,.q{font-family:Georgia,"Times New Roman",serif}
@@ -83,4 +83,13 @@ nav a{white-space:nowrap}
 .c{padding-left:1rem;padding-right:1rem}
 .tabs{flex-wrap:nowrap;justify-content:space-between;gap:.5rem}
 .tabs a{font-size:.92rem;white-space:nowrap}
+}
+
+/* mode sombre : le bandeau est déjà sombre ; on assombrit la page claire (sinon le navigateur l'inverse seul et le bouton devient invisible) */
+@media(prefers-color-scheme:dark){
+:root{--bg:#0e1517;--line:#2b3639;--txt:#e6eaeb;--soft:#b9c3c6;--jet:#e8f1f3;--am:#e27aa2}
+.tabs a,.legal,footer{color:#9aa5a8}
+.rv{color:#ec8fbb}
+.tally{background:#fff;border-radius:.6rem}
+.todo{background:#5a4d12;color:#fff3b0}
 }
